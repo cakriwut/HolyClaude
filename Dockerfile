@@ -27,6 +27,8 @@ ENV DEBIAN_FRONTEND=noninteractive \
     PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
 
 # ---------- s6-overlay v3 (multi-arch, with checksum verification) ----------
+# NOTE: When updating S6_OVERLAY_VERSION, also update the noarch sha256 below.
+# Get it from: https://github.com/just-containers/s6-overlay/releases/download/v<VERSION>/s6-overlay-noarch.tar.xz.sha256
 RUN apt-get update && apt-get install -y --no-install-recommends xz-utils curl ca-certificates && rm -rf /var/lib/apt/lists/*
 RUN curl -fsSL -o /tmp/s6-overlay-noarch.tar.xz \
       "https://github.com/just-containers/s6-overlay/releases/download/v${S6_OVERLAY_VERSION}/s6-overlay-noarch.tar.xz" && \
