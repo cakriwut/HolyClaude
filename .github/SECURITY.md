@@ -20,10 +20,10 @@ These are required for Chromium to function and are standard across Playwright, 
 
 | Mode | Default? | What it means |
 |------|----------|--------------|
-| `allowEdits` | **Yes** | Claude can edit files freely, asks before running shell commands |
+| `acceptEdits` | **Yes** | Claude can suggest file edits (you accept/reject), asks before running shell commands |
 | `bypassPermissions` | No | Claude runs any command without confirmation |
 
-The default `allowEdits` mode is safe for most users. `bypassPermissions` is documented for power users who understand the implications.
+The default `acceptEdits` mode is safe for most users. `bypassPermissions` is documented for power users who understand the implications.
 
 ## Credential Storage
 

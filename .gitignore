@@ -5,8 +5,15 @@ workspace/*
 
 # Environment files with secrets
 .env
+.env.local
+.env.*.local
 credentials
 credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
 
 # OS files
 .DS_Store
